@@ -1,0 +1,6 @@
+<?php
+
+
+include "katalog.php";
+
+?>
